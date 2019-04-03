@@ -1,4 +1,4 @@
-# Parameters
+## Parameters
 
 --maf_with_pair_id = a maf file that must include column names: 'pair_id', 'Hugo_Symbol', 'Variant_Classification', and 'Protein_Change' as called by your standard variant calling pipeline/method (Mutect, etc.).
 
