@@ -1,8 +1,6 @@
-# Welcome to the pretty-comut-plotting wiki!
+# Parameters
 
-### Parameters for _main_comut_script.R_
-
---maf_with_pair_id = a maf file that must include column names: 'pair_id', 'Hugo_Symbol', 'Variant_Classification', and 'Protein_Change'
+--maf_with_pair_id = a maf file that must include column names: 'pair_id', 'Hugo_Symbol', 'Variant_Classification', and 'Protein_Change' as called by your standard variant calling pipeline/method (Mutect, etc.).
 
 pair_id | Hugo_Symbol | Variant_Classification | Protein_Change
 ------------ | ------------ | ------------ | ------------
@@ -43,6 +41,7 @@ sample2 | response | non-responder |
 
 --melted_genomics_df = .tsv file of melted (i.e. long-form) genomics data that must include column names: 'pair_id', 'variable', and 'value'.
 
+*note: the two "melted" files can be the same file, but this example just happens to split clinical from the more meta genomic data. 
 
 pair_id | variable | value | 
 ------------ | ------------ | ------------ |
