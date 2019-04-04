@@ -20,6 +20,8 @@ Load in files from local file path (default is to test data included in this rep
 
 Builds each sub-plot using the helper functions and save as ggplot object
 ![build_subplots](https://github.com/cheungatm/pretty-comut-plotting/blob/master/images/build_subplots.png)
+example of the clinical response subplot:
+![clinical subplot](https://github.com/cheungatm/pretty-comut-plotting/blob/master/images/clinical_sub_plot.png)
 
 Aggregate the subplots using the "egg" library.
 ![create_agg_plot](https://github.com/cheungatm/pretty-comut-plotting/blob/master/images/create_aggregate_comut_plot.png)
